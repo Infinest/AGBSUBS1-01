@@ -19,7 +19,7 @@ For ease of soldering any fine-pitched components (like J1) ENIG as surface fini
 
 | Reference        | Part Number           | Description  |
 | ------------- |:-------------:| -----:|
-| R1, R2 | RC0201FR-0710KL (or equivalent) | 10K Ω resistor 0201 (0603 metric)|
+| R1, R2, R3 | RC0201FR-0710KL (or equivalent) | 10K Ω resistor 0201 (0603 metric)|
 | C1, C2, C3 | GRM033R60J104KE19D (or equivalent) | 0.1µF capacitor 0201 (0603 metric)|
 | U1 | FM28V020-TG | 256kbit FRAM |
 | U2 | MX29L010TC-15A1 or LE26FV10N1TS / SST39VF512 or SST39LF512 | 1Mbit Flash / 512kbit Flash  |
@@ -28,8 +28,8 @@ For ease of soldering any fine-pitched components (like J1) ENIG as surface fini
 
 ### Note:
 Per PCB only populate **ONE** of **U1**, **U2** or **U3**
-- **R2** & **C2** should be added if U1 is being populated
-- **R2** & **C3** should be added if U2 is being populated
+- **R2**, **R3** & **C2** should be added if U1 is being populated
+- **R3** & **C3** should be added if U2 is being populated
 - **R1** & **C1** should be added if U3 is being populated
 
 ## Examples
