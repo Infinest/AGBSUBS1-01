@@ -34,15 +34,18 @@ Per PCB only populate **ONE** of **U1**, **U2** or **U3**
 
 ## Examples
 ### 256kbit FRAM
-![256kbit FRAM](https://github.com/user-attachments/assets/4cbfdd6e-4b26-457d-aa48-7760831ff34c)
+![256kbit FRAM](https://github.com/user-attachments/assets/e1b683b1-5498-440a-a496-2a725cf884ef)
 
 ### 64kbit EEPROM
 ![64kbit EEPROM](https://github.com/user-attachments/assets/2f8d01d3-4738-4193-8362-844d08df43ea)
+(Old version of the PCB pictured)
 
 ### 1Mbit Flash
 ![1Mbit Flash](https://github.com/user-attachments/assets/e8c5cdcb-ef92-4572-ab72-89716537650f)
+(Old version of the PCB pictured)
 
 ## Additional Images:
 ![image](https://github.com/user-attachments/assets/cd2af5ca-4d19-4341-b3be-2f40a7177c52)
-![image](https://github.com/user-attachments/assets/9eddde3b-7e0f-47f6-b761-730c7dc2c732)
-![image](https://github.com/user-attachments/assets/64a42905-85e4-4eb6-8df6-f808e537269a)
+(Old version of the PCB pictured)
+![image](https://github.com/user-attachments/assets/efaf4aff-0863-416f-95c6-424c17179712)
+![image](https://github.com/user-attachments/assets/eea66740-3d12-4024-80a8-bc78a821a504)
